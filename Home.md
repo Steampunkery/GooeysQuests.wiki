@@ -1,12 +1,12 @@
 # Welcome
-You've found your wayto the GooeysQuests wiki. This is a player guide for showcasing features and showing new players how to get started.
+You've found your way to the GooeysQuests wiki. This is a player guide for showcasing features and showing new players how to get started.
 
 # Getting started
-The first thing you should do is make sure you have the GooeysQuests module downloaded. You can do this through the in-game interface. Open Terasology, click "Single Player" then click "Create" to make a new world. Next, click the "Modules" button. On the bottom left side of the resulting screen, make sure "Local Only" is **not** checked. You can then find "GooeysQuests" in the module list and click the download button. Here is a screenshot of what it should look like (I already have GooeysQuests, so my "Update" button will read "Download" on your game.):
-![Download Example](https://i.imgur.com/XCtseXG.png)
+The first thing you should do is make sure you have the GooeysQuests module downloaded. You can do this through the in-game interface. Open Terasology, click "Single Player" then click "Create" to make a new world. Next, click the "Modules" button. On the bottom left side of the resulting screen, make sure "Local Only" is **not** checked. You can then find "GooeysQuests" in the module list and click the download button. Here is a screenshot of what it should look like:
+![Download Example](https://i.imgur.com/m6bXrdn.png)
 
 # Meeting Gooey
-Gooey is the character that is spawned in-game to create the structures and quests for you to explore. As soon as you spawn you should see some square purple particles. If you don't see Gooey immediately, just turn in a circle. He always spawns very close to you.
+Gooey is the character that is spawned in-game to create the structures and quests for you to explore. As soon as you spawn you should see some square purple particles. If you don't see Gooey immediately, just turn in a circle. He always spawns very close to you. Gooey, however, will not spawn if your world generator doesn't have suffieciently large mountains. The Perlin world generator works fanstastically.
 ![Gooey](https://i.imgur.com/W0n6RjA.png)
 
 # Getting a Quest/Structure
